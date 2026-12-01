@@ -1,6 +1,6 @@
 ---
-Category:
-LAB:
+Category: OSCP - TjNull
+LAB: https://buymeacoffee.com/hackacademy/e/550439
 Difficulty:
 Featured:
 aliases:
